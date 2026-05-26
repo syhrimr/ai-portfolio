@@ -1,0 +1,21 @@
+{
+  "name": "ai-portfolio",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "chunk": "node ./scripts/ingest-cli.js --include-metadata true",
+    "chunk:no-meta": "node ./scripts/ingest-cli.js --include-metadata false",
+    "chunk:stats": "node ./scripts/ingest-cli.js --stats",
+    "chunk:help": "node ./scripts/ingest-cli.js --help",
+    "embed": "node ./scripts/embed.js",
+    "index-vectors": "node ./scripts/index-vectors.js",
+    "index-vectors:help": "node ./scripts/index-vectors.js --help",
+    "retrieve": "node ./scripts/retrieve.js",
+    "retrieve:help": "node ./scripts/retrieve.js --help",
+    "test": "node --test ./tests/rag/chunking/chunking.test.js"
+  },
+  "dependencies": {
+    "openai": "^6.39.0",
+    "yaml": "^2.3.1"
+  }
+}

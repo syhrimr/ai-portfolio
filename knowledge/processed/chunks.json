@@ -1,0 +1,1333 @@
+[
+  {
+    "id": "knowledge_profile_index.yaml-profile-summary-0",
+    "documentId": "knowledge/profile/index.yaml",
+    "source": "knowledge/profile/index.yaml",
+    "type": "profile",
+    "text": "I am a passionate and dedicated software engineer with over 5 years of experience in frontend development. I specialize in creating responsive and user-friendly web applications using modern technologies. My expertise includes JavaScript, VueJS, and CSS, and I am committed to delivering high-quality code and innovative solutions to enhance user experiences.\n\nSkills: JavaScript, Typescript, React, Vue\n\nPrimary roles: Frontend Developer\n\nContact:\n\n- Email: mailto:syahri.maulana.ramadhan@gmail.com\n\n- LinkedIn: https://www.linkedin.com/in/syahrimaulana/\n\n- GitHub: https://github.com/syhrimr\n\n- Twitter: https://twitter.com/arinomluu",
+    "metadata": {
+      "name": "Syahri Maulana Ramadhan",
+      "nickname": "Ari",
+      "title": "Software Engineer",
+      "years_of_experience": 5,
+      "primary_roles": [
+        "Frontend Developer"
+      ],
+      "specializations": [
+        "Frontend Developer"
+      ],
+      "summary": "I am a passionate and dedicated software engineer with over 5 years of experience in frontend development. I specialize in creating responsive and user-friendly web applications using modern technologies. My expertise includes JavaScript, VueJS, and CSS, and I am committed to delivering high-quality code and innovative solutions to enhance user experiences.\n",
+      "skills": [
+        "JavaScript",
+        "Typescript",
+        "React",
+        "Vue"
+      ],
+      "contact_links": [
+        {
+          "type": "Email",
+          "url": "mailto:syahri.maulana.ramadhan@gmail.com"
+        },
+        {
+          "type": "LinkedIn",
+          "url": "https://www.linkedin.com/in/syahrimaulana/"
+        },
+        {
+          "type": "GitHub",
+          "url": "https://github.com/syhrimr"
+        },
+        {
+          "type": "Twitter",
+          "url": "https://twitter.com/arinomluu"
+        }
+      ],
+      "documentType": "profile",
+      "section": "profile-summary",
+      "index": 0,
+      "sectionId": "profile-profile-summary-0",
+      "techFilters": [
+        "CSS",
+        "Frontend",
+        "Git",
+        "Java",
+        "JavaScript",
+        "REST API",
+        "React",
+        "TypeScript",
+        "Vue"
+      ],
+      "tags": [
+        "summary",
+        "type:profile"
+      ]
+    },
+    "tokens": 98
+  },
+  {
+    "id": "knowledge_profile_index.yaml-profile-skills-1",
+    "documentId": "knowledge/profile/index.yaml",
+    "source": "knowledge/profile/index.yaml",
+    "type": "profile",
+    "text": "Skills:\n- JavaScript\n- Typescript\n- React\n- Vue",
+    "metadata": {
+      "name": "Syahri Maulana Ramadhan",
+      "nickname": "Ari",
+      "title": "Software Engineer",
+      "years_of_experience": 5,
+      "primary_roles": [
+        "Frontend Developer"
+      ],
+      "specializations": [
+        "Frontend Developer"
+      ],
+      "summary": "I am a passionate and dedicated software engineer with over 5 years of experience in frontend development. I specialize in creating responsive and user-friendly web applications using modern technologies. My expertise includes JavaScript, VueJS, and CSS, and I am committed to delivering high-quality code and innovative solutions to enhance user experiences.\n",
+      "skills": [
+        "JavaScript",
+        "Typescript",
+        "React",
+        "Vue"
+      ],
+      "contact_links": [
+        {
+          "type": "Email",
+          "url": "mailto:syahri.maulana.ramadhan@gmail.com"
+        },
+        {
+          "type": "LinkedIn",
+          "url": "https://www.linkedin.com/in/syahrimaulana/"
+        },
+        {
+          "type": "GitHub",
+          "url": "https://github.com/syhrimr"
+        },
+        {
+          "type": "Twitter",
+          "url": "https://twitter.com/arinomluu"
+        }
+      ],
+      "documentType": "profile",
+      "section": "profile-skills",
+      "index": 1,
+      "sectionId": "profile-profile-skills-1",
+      "techFilters": [
+        "Java",
+        "JavaScript",
+        "React",
+        "TypeScript",
+        "Vue",
+        "CSS",
+        "Frontend",
+        "Git",
+        "REST API"
+      ],
+      "tags": [
+        "skills",
+        "type:profile"
+      ]
+    },
+    "tokens": 12
+  },
+  {
+    "id": "knowledge_profile_index.yaml-profile-contacts-2",
+    "documentId": "knowledge/profile/index.yaml",
+    "source": "knowledge/profile/index.yaml",
+    "type": "profile",
+    "text": "Contact:\n- Email: mailto:syahri.maulana.ramadhan@gmail.com\n- LinkedIn: https://www.linkedin.com/in/syahrimaulana/\n- GitHub: https://github.com/syhrimr\n- Twitter: https://twitter.com/arinomluu",
+    "metadata": {
+      "name": "Syahri Maulana Ramadhan",
+      "nickname": "Ari",
+      "title": "Software Engineer",
+      "years_of_experience": 5,
+      "primary_roles": [
+        "Frontend Developer"
+      ],
+      "specializations": [
+        "Frontend Developer"
+      ],
+      "summary": "I am a passionate and dedicated software engineer with over 5 years of experience in frontend development. I specialize in creating responsive and user-friendly web applications using modern technologies. My expertise includes JavaScript, VueJS, and CSS, and I am committed to delivering high-quality code and innovative solutions to enhance user experiences.\n",
+      "skills": [
+        "JavaScript",
+        "Typescript",
+        "React",
+        "Vue"
+      ],
+      "contact_links": [
+        {
+          "type": "Email",
+          "url": "mailto:syahri.maulana.ramadhan@gmail.com"
+        },
+        {
+          "type": "LinkedIn",
+          "url": "https://www.linkedin.com/in/syahrimaulana/"
+        },
+        {
+          "type": "GitHub",
+          "url": "https://github.com/syhrimr"
+        },
+        {
+          "type": "Twitter",
+          "url": "https://twitter.com/arinomluu"
+        }
+      ],
+      "documentType": "profile",
+      "section": "profile-contacts",
+      "index": 2,
+      "sectionId": "profile-profile-contacts-2",
+      "techFilters": [
+        "Git",
+        "REST API",
+        "CSS",
+        "Frontend",
+        "Java",
+        "JavaScript",
+        "React",
+        "TypeScript",
+        "Vue"
+      ],
+      "tags": [
+        "contact",
+        "type:profile"
+      ]
+    },
+    "tokens": 18
+  },
+  {
+    "id": "knowledge_experiences_dana.json-experience-summary-0",
+    "documentId": "knowledge/experiences/dana.json",
+    "source": "knowledge/experiences/dana.json",
+    "type": "experience",
+    "text": "Role: Software Engineer\n\nCompany: DANA\n\nBusiness domain: Fintech\n\nArchitecture notes:\nThe DANA application follows a microservices architecture, allowing for scalability and maintainability. The frontend is built using Flutter, while the backend services are developed using Node.js and hosted on AWS.\n\nResponsibilities:\n- Develop and maintain the DANA mobile application, ensuring high performance and responsiveness.\n- Collaborate with cross-functional teams to define, design, and ship new features.\n- Identify and correct bottlenecks and fix bugs to improve application performance.\n- Continuously discover, evaluate, and implement new technologies to maximize development efficiency.\n\nAchievements:\n- Successfully launched a new feature that increased user engagement by 20%.\n- Optimized the application performance, resulting in a 30% reduction in load times.\n\nImpact metrics:\n- Increased user engagement by 20% after launching a new feature.\n- Reduced application load times by 30% through performance optimizations.",
+    "metadata": {
+      "company": "DANA",
+      "role": "Software Engineer",
+      "start_date": "2024-12-16",
+      "responsibilities": [
+        "Develop and maintain the DANA mobile application, ensuring high performance and responsiveness.",
+        "Collaborate with cross-functional teams to define, design, and ship new features.",
+        "Identify and correct bottlenecks and fix bugs to improve application performance.",
+        "Continuously discover, evaluate, and implement new technologies to maximize development efficiency."
+      ],
+      "achievements": [
+        "Successfully launched a new feature that increased user engagement by 20%.",
+        "Optimized the application performance, resulting in a 30% reduction in load times."
+      ],
+      "technologies": [
+        "Flutter",
+        "Dart",
+        "Firebase",
+        "Git"
+      ],
+      "business_domain": "Fintech",
+      "team_size": 10,
+      "architecture_notes": "The DANA application follows a microservices architecture, allowing for scalability and maintainability. The frontend is built using Flutter, while the backend services are developed using Node.js and hosted on AWS.",
+      "impact_metrics": [
+        "Increased user engagement by 20% after launching a new feature.",
+        "Reduced application load times by 30% through performance optimizations."
+      ],
+      "documentType": "experience",
+      "section": "experience-summary",
+      "index": 0,
+      "sectionId": "experience-experience-summary-0",
+      "techFilters": [
+        "AWS",
+        "Backend",
+        "Frontend",
+        "JavaScript",
+        "Node.js",
+        "TypeScript",
+        "Git"
+      ],
+      "tags": [
+        "experience",
+        "summary",
+        "type:experience"
+      ]
+    },
+    "tokens": 186
+  },
+  {
+    "id": "knowledge_experiences_dana.json-role-1",
+    "documentId": "knowledge/experiences/dana.json",
+    "source": "knowledge/experiences/dana.json",
+    "type": "experience",
+    "text": "Role: Software Engineer",
+    "metadata": {
+      "company": "DANA",
+      "role": "Software Engineer",
+      "start_date": "2024-12-16",
+      "responsibilities": [
+        "Develop and maintain the DANA mobile application, ensuring high performance and responsiveness.",
+        "Collaborate with cross-functional teams to define, design, and ship new features.",
+        "Identify and correct bottlenecks and fix bugs to improve application performance.",
+        "Continuously discover, evaluate, and implement new technologies to maximize development efficiency."
+      ],
+      "achievements": [
+        "Successfully launched a new feature that increased user engagement by 20%.",
+        "Optimized the application performance, resulting in a 30% reduction in load times."
+      ],
+      "technologies": [
+        "Flutter",
+        "Dart",
+        "Firebase",
+        "Git"
+      ],
+      "business_domain": "Fintech",
+      "team_size": 10,
+      "architecture_notes": "The DANA application follows a microservices architecture, allowing for scalability and maintainability. The frontend is built using Flutter, while the backend services are developed using Node.js and hosted on AWS.",
+      "impact_metrics": [
+        "Increased user engagement by 20% after launching a new feature.",
+        "Reduced application load times by 30% through performance optimizations."
+      ],
+      "documentType": "experience",
+      "section": "role",
+      "index": 1,
+      "field": "role",
+      "sectionId": "experience-role-1",
+      "techFilters": [
+        "AWS",
+        "Backend",
+        "Frontend",
+        "Git",
+        "JavaScript",
+        "Node.js",
+        "TypeScript"
+      ],
+      "tags": [
+        "type:experience"
+      ]
+    },
+    "tokens": 4
+  },
+  {
+    "id": "knowledge_experiences_dana.json-company-2",
+    "documentId": "knowledge/experiences/dana.json",
+    "source": "knowledge/experiences/dana.json",
+    "type": "experience",
+    "text": "Company: DANA",
+    "metadata": {
+      "company": "DANA",
+      "role": "Software Engineer",
+      "start_date": "2024-12-16",
+      "responsibilities": [
+        "Develop and maintain the DANA mobile application, ensuring high performance and responsiveness.",
+        "Collaborate with cross-functional teams to define, design, and ship new features.",
+        "Identify and correct bottlenecks and fix bugs to improve application performance.",
+        "Continuously discover, evaluate, and implement new technologies to maximize development efficiency."
+      ],
+      "achievements": [
+        "Successfully launched a new feature that increased user engagement by 20%.",
+        "Optimized the application performance, resulting in a 30% reduction in load times."
+      ],
+      "technologies": [
+        "Flutter",
+        "Dart",
+        "Firebase",
+        "Git"
+      ],
+      "business_domain": "Fintech",
+      "team_size": 10,
+      "architecture_notes": "The DANA application follows a microservices architecture, allowing for scalability and maintainability. The frontend is built using Flutter, while the backend services are developed using Node.js and hosted on AWS.",
+      "impact_metrics": [
+        "Increased user engagement by 20% after launching a new feature.",
+        "Reduced application load times by 30% through performance optimizations."
+      ],
+      "documentType": "experience",
+      "section": "company",
+      "index": 2,
+      "field": "company",
+      "sectionId": "experience-company-2",
+      "techFilters": [
+        "AWS",
+        "Backend",
+        "Frontend",
+        "Git",
+        "JavaScript",
+        "Node.js",
+        "TypeScript"
+      ],
+      "tags": [
+        "type:experience"
+      ]
+    },
+    "tokens": 3
+  },
+  {
+    "id": "knowledge_experiences_dana.json-business_domain-3",
+    "documentId": "knowledge/experiences/dana.json",
+    "source": "knowledge/experiences/dana.json",
+    "type": "experience",
+    "text": "Business domain: Fintech",
+    "metadata": {
+      "company": "DANA",
+      "role": "Software Engineer",
+      "start_date": "2024-12-16",
+      "responsibilities": [
+        "Develop and maintain the DANA mobile application, ensuring high performance and responsiveness.",
+        "Collaborate with cross-functional teams to define, design, and ship new features.",
+        "Identify and correct bottlenecks and fix bugs to improve application performance.",
+        "Continuously discover, evaluate, and implement new technologies to maximize development efficiency."
+      ],
+      "achievements": [
+        "Successfully launched a new feature that increased user engagement by 20%.",
+        "Optimized the application performance, resulting in a 30% reduction in load times."
+      ],
+      "technologies": [
+        "Flutter",
+        "Dart",
+        "Firebase",
+        "Git"
+      ],
+      "business_domain": "Fintech",
+      "team_size": 10,
+      "architecture_notes": "The DANA application follows a microservices architecture, allowing for scalability and maintainability. The frontend is built using Flutter, while the backend services are developed using Node.js and hosted on AWS.",
+      "impact_metrics": [
+        "Increased user engagement by 20% after launching a new feature.",
+        "Reduced application load times by 30% through performance optimizations."
+      ],
+      "documentType": "experience",
+      "section": "business_domain",
+      "index": 3,
+      "field": "business_domain",
+      "sectionId": "experience-business_domain-3",
+      "techFilters": [
+        "AWS",
+        "Backend",
+        "Frontend",
+        "Git",
+        "JavaScript",
+        "Node.js",
+        "TypeScript"
+      ],
+      "tags": [
+        "type:experience"
+      ]
+    },
+    "tokens": 4
+  },
+  {
+    "id": "knowledge_experiences_dana.json-architecture_notes-4",
+    "documentId": "knowledge/experiences/dana.json",
+    "source": "knowledge/experiences/dana.json",
+    "type": "experience",
+    "text": "Architecture notes: The DANA application follows a microservices architecture, allowing for scalability and maintainability. The frontend is built using Flutter, while the backend services are developed using Node.js and hosted on AWS.",
+    "metadata": {
+      "company": "DANA",
+      "role": "Software Engineer",
+      "start_date": "2024-12-16",
+      "responsibilities": [
+        "Develop and maintain the DANA mobile application, ensuring high performance and responsiveness.",
+        "Collaborate with cross-functional teams to define, design, and ship new features.",
+        "Identify and correct bottlenecks and fix bugs to improve application performance.",
+        "Continuously discover, evaluate, and implement new technologies to maximize development efficiency."
+      ],
+      "achievements": [
+        "Successfully launched a new feature that increased user engagement by 20%.",
+        "Optimized the application performance, resulting in a 30% reduction in load times."
+      ],
+      "technologies": [
+        "Flutter",
+        "Dart",
+        "Firebase",
+        "Git"
+      ],
+      "business_domain": "Fintech",
+      "team_size": 10,
+      "architecture_notes": "The DANA application follows a microservices architecture, allowing for scalability and maintainability. The frontend is built using Flutter, while the backend services are developed using Node.js and hosted on AWS.",
+      "impact_metrics": [
+        "Increased user engagement by 20% after launching a new feature.",
+        "Reduced application load times by 30% through performance optimizations."
+      ],
+      "documentType": "experience",
+      "section": "architecture_notes",
+      "index": 4,
+      "field": "architecture_notes",
+      "sectionId": "experience-architecture_notes-4",
+      "techFilters": [
+        "AWS",
+        "Backend",
+        "Frontend",
+        "JavaScript",
+        "Node.js",
+        "Git",
+        "TypeScript"
+      ],
+      "tags": [
+        "architecture",
+        "type:experience"
+      ]
+    },
+    "tokens": 43
+  },
+  {
+    "id": "knowledge_experiences_dana.json-impact_metrics-1-5",
+    "documentId": "knowledge/experiences/dana.json",
+    "source": "knowledge/experiences/dana.json",
+    "type": "experience",
+    "text": "Impact metrics: Increased user engagement by 20% after launching a new feature.",
+    "metadata": {
+      "company": "DANA",
+      "role": "Software Engineer",
+      "start_date": "2024-12-16",
+      "responsibilities": [
+        "Develop and maintain the DANA mobile application, ensuring high performance and responsiveness.",
+        "Collaborate with cross-functional teams to define, design, and ship new features.",
+        "Identify and correct bottlenecks and fix bugs to improve application performance.",
+        "Continuously discover, evaluate, and implement new technologies to maximize development efficiency."
+      ],
+      "achievements": [
+        "Successfully launched a new feature that increased user engagement by 20%.",
+        "Optimized the application performance, resulting in a 30% reduction in load times."
+      ],
+      "technologies": [
+        "Flutter",
+        "Dart",
+        "Firebase",
+        "Git"
+      ],
+      "business_domain": "Fintech",
+      "team_size": 10,
+      "architecture_notes": "The DANA application follows a microservices architecture, allowing for scalability and maintainability. The frontend is built using Flutter, while the backend services are developed using Node.js and hosted on AWS.",
+      "impact_metrics": [
+        "Increased user engagement by 20% after launching a new feature.",
+        "Reduced application load times by 30% through performance optimizations."
+      ],
+      "documentType": "experience",
+      "section": "impact_metrics-1",
+      "index": 5,
+      "field": "impact_metrics",
+      "sectionId": "experience-impact_metrics-1-5",
+      "techFilters": [
+        "AWS",
+        "Backend",
+        "Frontend",
+        "Git",
+        "JavaScript",
+        "Node.js",
+        "TypeScript"
+      ],
+      "tags": [
+        "impact",
+        "type:experience"
+      ]
+    },
+    "tokens": 16
+  },
+  {
+    "id": "knowledge_experiences_dana.json-impact_metrics-2-6",
+    "documentId": "knowledge/experiences/dana.json",
+    "source": "knowledge/experiences/dana.json",
+    "type": "experience",
+    "text": "Impact metrics: Reduced application load times by 30% through performance optimizations.",
+    "metadata": {
+      "company": "DANA",
+      "role": "Software Engineer",
+      "start_date": "2024-12-16",
+      "responsibilities": [
+        "Develop and maintain the DANA mobile application, ensuring high performance and responsiveness.",
+        "Collaborate with cross-functional teams to define, design, and ship new features.",
+        "Identify and correct bottlenecks and fix bugs to improve application performance.",
+        "Continuously discover, evaluate, and implement new technologies to maximize development efficiency."
+      ],
+      "achievements": [
+        "Successfully launched a new feature that increased user engagement by 20%.",
+        "Optimized the application performance, resulting in a 30% reduction in load times."
+      ],
+      "technologies": [
+        "Flutter",
+        "Dart",
+        "Firebase",
+        "Git"
+      ],
+      "business_domain": "Fintech",
+      "team_size": 10,
+      "architecture_notes": "The DANA application follows a microservices architecture, allowing for scalability and maintainability. The frontend is built using Flutter, while the backend services are developed using Node.js and hosted on AWS.",
+      "impact_metrics": [
+        "Increased user engagement by 20% after launching a new feature.",
+        "Reduced application load times by 30% through performance optimizations."
+      ],
+      "documentType": "experience",
+      "section": "impact_metrics-2",
+      "index": 6,
+      "field": "impact_metrics",
+      "sectionId": "experience-impact_metrics-2-6",
+      "techFilters": [
+        "AWS",
+        "Backend",
+        "Frontend",
+        "Git",
+        "JavaScript",
+        "Node.js",
+        "TypeScript"
+      ],
+      "tags": [
+        "impact",
+        "type:experience"
+      ]
+    },
+    "tokens": 15
+  },
+  {
+    "id": "knowledge_experiences_mekari.json-experience-summary-0",
+    "documentId": "knowledge/experiences/mekari.json",
+    "source": "knowledge/experiences/mekari.json",
+    "type": "experience",
+    "text": "Role: Software Engineer\n\nCompany: Mekari\n\nBusiness domain: Fintech\n\nArchitecture notes:\nThe Mekari application follows a microservices architecture, allowing for scalability and maintainability. The frontend is built using Flutter, while the backend services are developed using Node.js and hosted on AWS.\n\nResponsibilities:\n- Develop and maintain the Mekari web application, ensuring high performance and responsiveness.\n- Collaborate with cross-functional teams to define, design, and ship new features.\n- Identify and correct bottlenecks and fix bugs to improve application performance.\n- Continuously discover, evaluate, and implement new technologies to maximize development efficiency.\n\nAchievements:\n- Successfully launched a new feature that increased user engagement by 20%.\n- Optimized the application performance, resulting in a 30% reduction in load times.\n\nImpact metrics:\n- Increased user engagement by 20% after launching a new feature.\n- Reduced application load times by 30% through performance optimizations.",
+    "metadata": {
+      "company": "Mekari",
+      "role": "Software Engineer",
+      "start_date": "2024-02-16",
+      "end_date": "2024-12-14",
+      "responsibilities": [
+        "Develop and maintain the Mekari web application, ensuring high performance and responsiveness.",
+        "Collaborate with cross-functional teams to define, design, and ship new features.",
+        "Identify and correct bottlenecks and fix bugs to improve application performance.",
+        "Continuously discover, evaluate, and implement new technologies to maximize development efficiency."
+      ],
+      "achievements": [
+        "Successfully launched a new feature that increased user engagement by 20%.",
+        "Optimized the application performance, resulting in a 30% reduction in load times."
+      ],
+      "technologies": [
+        "Flutter",
+        "Dart",
+        "Firebase",
+        "Git"
+      ],
+      "business_domain": "Fintech",
+      "team_size": 10,
+      "architecture_notes": "The Mekari application follows a microservices architecture, allowing for scalability and maintainability. The frontend is built using Flutter, while the backend services are developed using Node.js and hosted on AWS.",
+      "impact_metrics": [
+        "Increased user engagement by 20% after launching a new feature.",
+        "Reduced application load times by 30% through performance optimizations."
+      ],
+      "documentType": "experience",
+      "section": "experience-summary",
+      "index": 0,
+      "sectionId": "experience-experience-summary-0",
+      "techFilters": [
+        "AWS",
+        "Backend",
+        "Frontend",
+        "JavaScript",
+        "Node.js",
+        "TypeScript",
+        "Git"
+      ],
+      "tags": [
+        "experience",
+        "summary",
+        "type:experience"
+      ]
+    },
+    "tokens": 186
+  },
+  {
+    "id": "knowledge_experiences_mekari.json-role-1",
+    "documentId": "knowledge/experiences/mekari.json",
+    "source": "knowledge/experiences/mekari.json",
+    "type": "experience",
+    "text": "Role: Software Engineer",
+    "metadata": {
+      "company": "Mekari",
+      "role": "Software Engineer",
+      "start_date": "2024-02-16",
+      "end_date": "2024-12-14",
+      "responsibilities": [
+        "Develop and maintain the Mekari web application, ensuring high performance and responsiveness.",
+        "Collaborate with cross-functional teams to define, design, and ship new features.",
+        "Identify and correct bottlenecks and fix bugs to improve application performance.",
+        "Continuously discover, evaluate, and implement new technologies to maximize development efficiency."
+      ],
+      "achievements": [
+        "Successfully launched a new feature that increased user engagement by 20%.",
+        "Optimized the application performance, resulting in a 30% reduction in load times."
+      ],
+      "technologies": [
+        "Flutter",
+        "Dart",
+        "Firebase",
+        "Git"
+      ],
+      "business_domain": "Fintech",
+      "team_size": 10,
+      "architecture_notes": "The Mekari application follows a microservices architecture, allowing for scalability and maintainability. The frontend is built using Flutter, while the backend services are developed using Node.js and hosted on AWS.",
+      "impact_metrics": [
+        "Increased user engagement by 20% after launching a new feature.",
+        "Reduced application load times by 30% through performance optimizations."
+      ],
+      "documentType": "experience",
+      "section": "role",
+      "index": 1,
+      "field": "role",
+      "sectionId": "experience-role-1",
+      "techFilters": [
+        "AWS",
+        "Backend",
+        "Frontend",
+        "Git",
+        "JavaScript",
+        "Node.js",
+        "TypeScript"
+      ],
+      "tags": [
+        "type:experience"
+      ]
+    },
+    "tokens": 4
+  },
+  {
+    "id": "knowledge_experiences_mekari.json-company-2",
+    "documentId": "knowledge/experiences/mekari.json",
+    "source": "knowledge/experiences/mekari.json",
+    "type": "experience",
+    "text": "Company: Mekari",
+    "metadata": {
+      "company": "Mekari",
+      "role": "Software Engineer",
+      "start_date": "2024-02-16",
+      "end_date": "2024-12-14",
+      "responsibilities": [
+        "Develop and maintain the Mekari web application, ensuring high performance and responsiveness.",
+        "Collaborate with cross-functional teams to define, design, and ship new features.",
+        "Identify and correct bottlenecks and fix bugs to improve application performance.",
+        "Continuously discover, evaluate, and implement new technologies to maximize development efficiency."
+      ],
+      "achievements": [
+        "Successfully launched a new feature that increased user engagement by 20%.",
+        "Optimized the application performance, resulting in a 30% reduction in load times."
+      ],
+      "technologies": [
+        "Flutter",
+        "Dart",
+        "Firebase",
+        "Git"
+      ],
+      "business_domain": "Fintech",
+      "team_size": 10,
+      "architecture_notes": "The Mekari application follows a microservices architecture, allowing for scalability and maintainability. The frontend is built using Flutter, while the backend services are developed using Node.js and hosted on AWS.",
+      "impact_metrics": [
+        "Increased user engagement by 20% after launching a new feature.",
+        "Reduced application load times by 30% through performance optimizations."
+      ],
+      "documentType": "experience",
+      "section": "company",
+      "index": 2,
+      "field": "company",
+      "sectionId": "experience-company-2",
+      "techFilters": [
+        "AWS",
+        "Backend",
+        "Frontend",
+        "Git",
+        "JavaScript",
+        "Node.js",
+        "TypeScript"
+      ],
+      "tags": [
+        "type:experience"
+      ]
+    },
+    "tokens": 3
+  },
+  {
+    "id": "knowledge_experiences_mekari.json-business_domain-3",
+    "documentId": "knowledge/experiences/mekari.json",
+    "source": "knowledge/experiences/mekari.json",
+    "type": "experience",
+    "text": "Business domain: Fintech",
+    "metadata": {
+      "company": "Mekari",
+      "role": "Software Engineer",
+      "start_date": "2024-02-16",
+      "end_date": "2024-12-14",
+      "responsibilities": [
+        "Develop and maintain the Mekari web application, ensuring high performance and responsiveness.",
+        "Collaborate with cross-functional teams to define, design, and ship new features.",
+        "Identify and correct bottlenecks and fix bugs to improve application performance.",
+        "Continuously discover, evaluate, and implement new technologies to maximize development efficiency."
+      ],
+      "achievements": [
+        "Successfully launched a new feature that increased user engagement by 20%.",
+        "Optimized the application performance, resulting in a 30% reduction in load times."
+      ],
+      "technologies": [
+        "Flutter",
+        "Dart",
+        "Firebase",
+        "Git"
+      ],
+      "business_domain": "Fintech",
+      "team_size": 10,
+      "architecture_notes": "The Mekari application follows a microservices architecture, allowing for scalability and maintainability. The frontend is built using Flutter, while the backend services are developed using Node.js and hosted on AWS.",
+      "impact_metrics": [
+        "Increased user engagement by 20% after launching a new feature.",
+        "Reduced application load times by 30% through performance optimizations."
+      ],
+      "documentType": "experience",
+      "section": "business_domain",
+      "index": 3,
+      "field": "business_domain",
+      "sectionId": "experience-business_domain-3",
+      "techFilters": [
+        "AWS",
+        "Backend",
+        "Frontend",
+        "Git",
+        "JavaScript",
+        "Node.js",
+        "TypeScript"
+      ],
+      "tags": [
+        "type:experience"
+      ]
+    },
+    "tokens": 4
+  },
+  {
+    "id": "knowledge_experiences_mekari.json-architecture_notes-4",
+    "documentId": "knowledge/experiences/mekari.json",
+    "source": "knowledge/experiences/mekari.json",
+    "type": "experience",
+    "text": "Architecture notes: The Mekari application follows a microservices architecture, allowing for scalability and maintainability. The frontend is built using Flutter, while the backend services are developed using Node.js and hosted on AWS.",
+    "metadata": {
+      "company": "Mekari",
+      "role": "Software Engineer",
+      "start_date": "2024-02-16",
+      "end_date": "2024-12-14",
+      "responsibilities": [
+        "Develop and maintain the Mekari web application, ensuring high performance and responsiveness.",
+        "Collaborate with cross-functional teams to define, design, and ship new features.",
+        "Identify and correct bottlenecks and fix bugs to improve application performance.",
+        "Continuously discover, evaluate, and implement new technologies to maximize development efficiency."
+      ],
+      "achievements": [
+        "Successfully launched a new feature that increased user engagement by 20%.",
+        "Optimized the application performance, resulting in a 30% reduction in load times."
+      ],
+      "technologies": [
+        "Flutter",
+        "Dart",
+        "Firebase",
+        "Git"
+      ],
+      "business_domain": "Fintech",
+      "team_size": 10,
+      "architecture_notes": "The Mekari application follows a microservices architecture, allowing for scalability and maintainability. The frontend is built using Flutter, while the backend services are developed using Node.js and hosted on AWS.",
+      "impact_metrics": [
+        "Increased user engagement by 20% after launching a new feature.",
+        "Reduced application load times by 30% through performance optimizations."
+      ],
+      "documentType": "experience",
+      "section": "architecture_notes",
+      "index": 4,
+      "field": "architecture_notes",
+      "sectionId": "experience-architecture_notes-4",
+      "techFilters": [
+        "AWS",
+        "Backend",
+        "Frontend",
+        "JavaScript",
+        "Node.js",
+        "Git",
+        "TypeScript"
+      ],
+      "tags": [
+        "architecture",
+        "type:experience"
+      ]
+    },
+    "tokens": 43
+  },
+  {
+    "id": "knowledge_experiences_mekari.json-impact_metrics-1-5",
+    "documentId": "knowledge/experiences/mekari.json",
+    "source": "knowledge/experiences/mekari.json",
+    "type": "experience",
+    "text": "Impact metrics: Increased user engagement by 20% after launching a new feature.",
+    "metadata": {
+      "company": "Mekari",
+      "role": "Software Engineer",
+      "start_date": "2024-02-16",
+      "end_date": "2024-12-14",
+      "responsibilities": [
+        "Develop and maintain the Mekari web application, ensuring high performance and responsiveness.",
+        "Collaborate with cross-functional teams to define, design, and ship new features.",
+        "Identify and correct bottlenecks and fix bugs to improve application performance.",
+        "Continuously discover, evaluate, and implement new technologies to maximize development efficiency."
+      ],
+      "achievements": [
+        "Successfully launched a new feature that increased user engagement by 20%.",
+        "Optimized the application performance, resulting in a 30% reduction in load times."
+      ],
+      "technologies": [
+        "Flutter",
+        "Dart",
+        "Firebase",
+        "Git"
+      ],
+      "business_domain": "Fintech",
+      "team_size": 10,
+      "architecture_notes": "The Mekari application follows a microservices architecture, allowing for scalability and maintainability. The frontend is built using Flutter, while the backend services are developed using Node.js and hosted on AWS.",
+      "impact_metrics": [
+        "Increased user engagement by 20% after launching a new feature.",
+        "Reduced application load times by 30% through performance optimizations."
+      ],
+      "documentType": "experience",
+      "section": "impact_metrics-1",
+      "index": 5,
+      "field": "impact_metrics",
+      "sectionId": "experience-impact_metrics-1-5",
+      "techFilters": [
+        "AWS",
+        "Backend",
+        "Frontend",
+        "Git",
+        "JavaScript",
+        "Node.js",
+        "TypeScript"
+      ],
+      "tags": [
+        "impact",
+        "type:experience"
+      ]
+    },
+    "tokens": 16
+  },
+  {
+    "id": "knowledge_experiences_mekari.json-impact_metrics-2-6",
+    "documentId": "knowledge/experiences/mekari.json",
+    "source": "knowledge/experiences/mekari.json",
+    "type": "experience",
+    "text": "Impact metrics: Reduced application load times by 30% through performance optimizations.",
+    "metadata": {
+      "company": "Mekari",
+      "role": "Software Engineer",
+      "start_date": "2024-02-16",
+      "end_date": "2024-12-14",
+      "responsibilities": [
+        "Develop and maintain the Mekari web application, ensuring high performance and responsiveness.",
+        "Collaborate with cross-functional teams to define, design, and ship new features.",
+        "Identify and correct bottlenecks and fix bugs to improve application performance.",
+        "Continuously discover, evaluate, and implement new technologies to maximize development efficiency."
+      ],
+      "achievements": [
+        "Successfully launched a new feature that increased user engagement by 20%.",
+        "Optimized the application performance, resulting in a 30% reduction in load times."
+      ],
+      "technologies": [
+        "Flutter",
+        "Dart",
+        "Firebase",
+        "Git"
+      ],
+      "business_domain": "Fintech",
+      "team_size": 10,
+      "architecture_notes": "The Mekari application follows a microservices architecture, allowing for scalability and maintainability. The frontend is built using Flutter, while the backend services are developed using Node.js and hosted on AWS.",
+      "impact_metrics": [
+        "Increased user engagement by 20% after launching a new feature.",
+        "Reduced application load times by 30% through performance optimizations."
+      ],
+      "documentType": "experience",
+      "section": "impact_metrics-2",
+      "index": 6,
+      "field": "impact_metrics",
+      "sectionId": "experience-impact_metrics-2-6",
+      "techFilters": [
+        "AWS",
+        "Backend",
+        "Frontend",
+        "Git",
+        "JavaScript",
+        "Node.js",
+        "TypeScript"
+      ],
+      "tags": [
+        "impact",
+        "type:experience"
+      ]
+    },
+    "tokens": 15
+  },
+  {
+    "id": "knowledge_experiences_xtremax.json-experience-summary-0",
+    "documentId": "knowledge/experiences/xtremax.json",
+    "source": "knowledge/experiences/xtremax.json",
+    "type": "experience",
+    "text": "Role: Software Engineer\n\nCompany: Xtremax\n\nBusiness domain: Fintech\n\nArchitecture notes:\nThe Xtremax application follows a microservices architecture, allowing for scalability and maintainability. The frontend is built using Flutter, while the backend services are developed using Node.js and hosted on AWS.\n\nResponsibilities:\n- Develop and maintain the Xtremax web application, ensuring high performance and responsiveness.\n- Collaborate with cross-functional teams to define, design, and ship new features.\n- Identify and correct bottlenecks and fix bugs to improve application performance.\n- Continuously discover, evaluate, and implement new technologies to maximize development efficiency.\n\nAchievements:\n- Successfully launched a new feature that increased user engagement by 20%.\n- Optimized the application performance, resulting in a 30% reduction in load times.\n\nImpact metrics:\n- Increased user engagement by 20% after launching a new feature.\n- Reduced application load times by 30% through performance optimizations.",
+    "metadata": {
+      "company": "Xtremax",
+      "role": "Software Engineer",
+      "start_date": "2021-06-16",
+      "end_date": "2023-10-14",
+      "responsibilities": [
+        "Develop and maintain the Xtremax web application, ensuring high performance and responsiveness.",
+        "Collaborate with cross-functional teams to define, design, and ship new features.",
+        "Identify and correct bottlenecks and fix bugs to improve application performance.",
+        "Continuously discover, evaluate, and implement new technologies to maximize development efficiency."
+      ],
+      "achievements": [
+        "Successfully launched a new feature that increased user engagement by 20%.",
+        "Optimized the application performance, resulting in a 30% reduction in load times."
+      ],
+      "technologies": [
+        "Flutter",
+        "Dart",
+        "Firebase",
+        "Git"
+      ],
+      "business_domain": "Fintech",
+      "team_size": 10,
+      "architecture_notes": "The Xtremax application follows a microservices architecture, allowing for scalability and maintainability. The frontend is built using Flutter, while the backend services are developed using Node.js and hosted on AWS.",
+      "impact_metrics": [
+        "Increased user engagement by 20% after launching a new feature.",
+        "Reduced application load times by 30% through performance optimizations."
+      ],
+      "documentType": "experience",
+      "section": "experience-summary",
+      "index": 0,
+      "sectionId": "experience-experience-summary-0",
+      "techFilters": [
+        "AWS",
+        "Backend",
+        "Frontend",
+        "JavaScript",
+        "Node.js",
+        "TypeScript",
+        "Git"
+      ],
+      "tags": [
+        "experience",
+        "summary",
+        "type:experience"
+      ]
+    },
+    "tokens": 186
+  },
+  {
+    "id": "knowledge_experiences_xtremax.json-role-1",
+    "documentId": "knowledge/experiences/xtremax.json",
+    "source": "knowledge/experiences/xtremax.json",
+    "type": "experience",
+    "text": "Role: Software Engineer",
+    "metadata": {
+      "company": "Xtremax",
+      "role": "Software Engineer",
+      "start_date": "2021-06-16",
+      "end_date": "2023-10-14",
+      "responsibilities": [
+        "Develop and maintain the Xtremax web application, ensuring high performance and responsiveness.",
+        "Collaborate with cross-functional teams to define, design, and ship new features.",
+        "Identify and correct bottlenecks and fix bugs to improve application performance.",
+        "Continuously discover, evaluate, and implement new technologies to maximize development efficiency."
+      ],
+      "achievements": [
+        "Successfully launched a new feature that increased user engagement by 20%.",
+        "Optimized the application performance, resulting in a 30% reduction in load times."
+      ],
+      "technologies": [
+        "Flutter",
+        "Dart",
+        "Firebase",
+        "Git"
+      ],
+      "business_domain": "Fintech",
+      "team_size": 10,
+      "architecture_notes": "The Xtremax application follows a microservices architecture, allowing for scalability and maintainability. The frontend is built using Flutter, while the backend services are developed using Node.js and hosted on AWS.",
+      "impact_metrics": [
+        "Increased user engagement by 20% after launching a new feature.",
+        "Reduced application load times by 30% through performance optimizations."
+      ],
+      "documentType": "experience",
+      "section": "role",
+      "index": 1,
+      "field": "role",
+      "sectionId": "experience-role-1",
+      "techFilters": [
+        "AWS",
+        "Backend",
+        "Frontend",
+        "Git",
+        "JavaScript",
+        "Node.js",
+        "TypeScript"
+      ],
+      "tags": [
+        "type:experience"
+      ]
+    },
+    "tokens": 4
+  },
+  {
+    "id": "knowledge_experiences_xtremax.json-company-2",
+    "documentId": "knowledge/experiences/xtremax.json",
+    "source": "knowledge/experiences/xtremax.json",
+    "type": "experience",
+    "text": "Company: Xtremax",
+    "metadata": {
+      "company": "Xtremax",
+      "role": "Software Engineer",
+      "start_date": "2021-06-16",
+      "end_date": "2023-10-14",
+      "responsibilities": [
+        "Develop and maintain the Xtremax web application, ensuring high performance and responsiveness.",
+        "Collaborate with cross-functional teams to define, design, and ship new features.",
+        "Identify and correct bottlenecks and fix bugs to improve application performance.",
+        "Continuously discover, evaluate, and implement new technologies to maximize development efficiency."
+      ],
+      "achievements": [
+        "Successfully launched a new feature that increased user engagement by 20%.",
+        "Optimized the application performance, resulting in a 30% reduction in load times."
+      ],
+      "technologies": [
+        "Flutter",
+        "Dart",
+        "Firebase",
+        "Git"
+      ],
+      "business_domain": "Fintech",
+      "team_size": 10,
+      "architecture_notes": "The Xtremax application follows a microservices architecture, allowing for scalability and maintainability. The frontend is built using Flutter, while the backend services are developed using Node.js and hosted on AWS.",
+      "impact_metrics": [
+        "Increased user engagement by 20% after launching a new feature.",
+        "Reduced application load times by 30% through performance optimizations."
+      ],
+      "documentType": "experience",
+      "section": "company",
+      "index": 2,
+      "field": "company",
+      "sectionId": "experience-company-2",
+      "techFilters": [
+        "AWS",
+        "Backend",
+        "Frontend",
+        "Git",
+        "JavaScript",
+        "Node.js",
+        "TypeScript"
+      ],
+      "tags": [
+        "type:experience"
+      ]
+    },
+    "tokens": 3
+  },
+  {
+    "id": "knowledge_experiences_xtremax.json-business_domain-3",
+    "documentId": "knowledge/experiences/xtremax.json",
+    "source": "knowledge/experiences/xtremax.json",
+    "type": "experience",
+    "text": "Business domain: Fintech",
+    "metadata": {
+      "company": "Xtremax",
+      "role": "Software Engineer",
+      "start_date": "2021-06-16",
+      "end_date": "2023-10-14",
+      "responsibilities": [
+        "Develop and maintain the Xtremax web application, ensuring high performance and responsiveness.",
+        "Collaborate with cross-functional teams to define, design, and ship new features.",
+        "Identify and correct bottlenecks and fix bugs to improve application performance.",
+        "Continuously discover, evaluate, and implement new technologies to maximize development efficiency."
+      ],
+      "achievements": [
+        "Successfully launched a new feature that increased user engagement by 20%.",
+        "Optimized the application performance, resulting in a 30% reduction in load times."
+      ],
+      "technologies": [
+        "Flutter",
+        "Dart",
+        "Firebase",
+        "Git"
+      ],
+      "business_domain": "Fintech",
+      "team_size": 10,
+      "architecture_notes": "The Xtremax application follows a microservices architecture, allowing for scalability and maintainability. The frontend is built using Flutter, while the backend services are developed using Node.js and hosted on AWS.",
+      "impact_metrics": [
+        "Increased user engagement by 20% after launching a new feature.",
+        "Reduced application load times by 30% through performance optimizations."
+      ],
+      "documentType": "experience",
+      "section": "business_domain",
+      "index": 3,
+      "field": "business_domain",
+      "sectionId": "experience-business_domain-3",
+      "techFilters": [
+        "AWS",
+        "Backend",
+        "Frontend",
+        "Git",
+        "JavaScript",
+        "Node.js",
+        "TypeScript"
+      ],
+      "tags": [
+        "type:experience"
+      ]
+    },
+    "tokens": 4
+  },
+  {
+    "id": "knowledge_experiences_xtremax.json-architecture_notes-4",
+    "documentId": "knowledge/experiences/xtremax.json",
+    "source": "knowledge/experiences/xtremax.json",
+    "type": "experience",
+    "text": "Architecture notes: The Xtremax application follows a microservices architecture, allowing for scalability and maintainability. The frontend is built using Flutter, while the backend services are developed using Node.js and hosted on AWS.",
+    "metadata": {
+      "company": "Xtremax",
+      "role": "Software Engineer",
+      "start_date": "2021-06-16",
+      "end_date": "2023-10-14",
+      "responsibilities": [
+        "Develop and maintain the Xtremax web application, ensuring high performance and responsiveness.",
+        "Collaborate with cross-functional teams to define, design, and ship new features.",
+        "Identify and correct bottlenecks and fix bugs to improve application performance.",
+        "Continuously discover, evaluate, and implement new technologies to maximize development efficiency."
+      ],
+      "achievements": [
+        "Successfully launched a new feature that increased user engagement by 20%.",
+        "Optimized the application performance, resulting in a 30% reduction in load times."
+      ],
+      "technologies": [
+        "Flutter",
+        "Dart",
+        "Firebase",
+        "Git"
+      ],
+      "business_domain": "Fintech",
+      "team_size": 10,
+      "architecture_notes": "The Xtremax application follows a microservices architecture, allowing for scalability and maintainability. The frontend is built using Flutter, while the backend services are developed using Node.js and hosted on AWS.",
+      "impact_metrics": [
+        "Increased user engagement by 20% after launching a new feature.",
+        "Reduced application load times by 30% through performance optimizations."
+      ],
+      "documentType": "experience",
+      "section": "architecture_notes",
+      "index": 4,
+      "field": "architecture_notes",
+      "sectionId": "experience-architecture_notes-4",
+      "techFilters": [
+        "AWS",
+        "Backend",
+        "Frontend",
+        "JavaScript",
+        "Node.js",
+        "Git",
+        "TypeScript"
+      ],
+      "tags": [
+        "architecture",
+        "type:experience"
+      ]
+    },
+    "tokens": 43
+  },
+  {
+    "id": "knowledge_experiences_xtremax.json-impact_metrics-1-5",
+    "documentId": "knowledge/experiences/xtremax.json",
+    "source": "knowledge/experiences/xtremax.json",
+    "type": "experience",
+    "text": "Impact metrics: Increased user engagement by 20% after launching a new feature.",
+    "metadata": {
+      "company": "Xtremax",
+      "role": "Software Engineer",
+      "start_date": "2021-06-16",
+      "end_date": "2023-10-14",
+      "responsibilities": [
+        "Develop and maintain the Xtremax web application, ensuring high performance and responsiveness.",
+        "Collaborate with cross-functional teams to define, design, and ship new features.",
+        "Identify and correct bottlenecks and fix bugs to improve application performance.",
+        "Continuously discover, evaluate, and implement new technologies to maximize development efficiency."
+      ],
+      "achievements": [
+        "Successfully launched a new feature that increased user engagement by 20%.",
+        "Optimized the application performance, resulting in a 30% reduction in load times."
+      ],
+      "technologies": [
+        "Flutter",
+        "Dart",
+        "Firebase",
+        "Git"
+      ],
+      "business_domain": "Fintech",
+      "team_size": 10,
+      "architecture_notes": "The Xtremax application follows a microservices architecture, allowing for scalability and maintainability. The frontend is built using Flutter, while the backend services are developed using Node.js and hosted on AWS.",
+      "impact_metrics": [
+        "Increased user engagement by 20% after launching a new feature.",
+        "Reduced application load times by 30% through performance optimizations."
+      ],
+      "documentType": "experience",
+      "section": "impact_metrics-1",
+      "index": 5,
+      "field": "impact_metrics",
+      "sectionId": "experience-impact_metrics-1-5",
+      "techFilters": [
+        "AWS",
+        "Backend",
+        "Frontend",
+        "Git",
+        "JavaScript",
+        "Node.js",
+        "TypeScript"
+      ],
+      "tags": [
+        "impact",
+        "type:experience"
+      ]
+    },
+    "tokens": 16
+  },
+  {
+    "id": "knowledge_experiences_xtremax.json-impact_metrics-2-6",
+    "documentId": "knowledge/experiences/xtremax.json",
+    "source": "knowledge/experiences/xtremax.json",
+    "type": "experience",
+    "text": "Impact metrics: Reduced application load times by 30% through performance optimizations.",
+    "metadata": {
+      "company": "Xtremax",
+      "role": "Software Engineer",
+      "start_date": "2021-06-16",
+      "end_date": "2023-10-14",
+      "responsibilities": [
+        "Develop and maintain the Xtremax web application, ensuring high performance and responsiveness.",
+        "Collaborate with cross-functional teams to define, design, and ship new features.",
+        "Identify and correct bottlenecks and fix bugs to improve application performance.",
+        "Continuously discover, evaluate, and implement new technologies to maximize development efficiency."
+      ],
+      "achievements": [
+        "Successfully launched a new feature that increased user engagement by 20%.",
+        "Optimized the application performance, resulting in a 30% reduction in load times."
+      ],
+      "technologies": [
+        "Flutter",
+        "Dart",
+        "Firebase",
+        "Git"
+      ],
+      "business_domain": "Fintech",
+      "team_size": 10,
+      "architecture_notes": "The Xtremax application follows a microservices architecture, allowing for scalability and maintainability. The frontend is built using Flutter, while the backend services are developed using Node.js and hosted on AWS.",
+      "impact_metrics": [
+        "Increased user engagement by 20% after launching a new feature.",
+        "Reduced application load times by 30% through performance optimizations."
+      ],
+      "documentType": "experience",
+      "section": "impact_metrics-2",
+      "index": 6,
+      "field": "impact_metrics",
+      "sectionId": "experience-impact_metrics-2-6",
+      "techFilters": [
+        "AWS",
+        "Backend",
+        "Frontend",
+        "Git",
+        "JavaScript",
+        "Node.js",
+        "TypeScript"
+      ],
+      "tags": [
+        "impact",
+        "type:experience"
+      ]
+    },
+    "tokens": 15
+  }
+]

@@ -1,0 +1,24 @@
+{
+  "company": "Xtremax",
+  "role": "Software Engineer",
+  "start_date": "2021-06-16",
+  "end_date": "2023-10-14",
+  "responsibilities": [
+    "Develop and maintain the Xtremax web application, ensuring high performance and responsiveness.",
+    "Collaborate with cross-functional teams to define, design, and ship new features.",
+    "Identify and correct bottlenecks and fix bugs to improve application performance.",
+    "Continuously discover, evaluate, and implement new technologies to maximize development efficiency."
+  ],
+  "achievements": [
+    "Successfully launched a new feature that increased user engagement by 20%.",
+    "Optimized the application performance, resulting in a 30% reduction in load times."
+  ],
+  "technologies": ["Flutter", "Dart", "Firebase", "Git"],
+  "business_domain": "Fintech",
+  "team_size": 10,
+  "architecture_notes": "The Xtremax application follows a microservices architecture, allowing for scalability and maintainability. The frontend is built using Flutter, while the backend services are developed using Node.js and hosted on AWS.",
+  "impact_metrics": [
+    "Increased user engagement by 20% after launching a new feature.",
+    "Reduced application load times by 30% through performance optimizations."
+  ]
+}

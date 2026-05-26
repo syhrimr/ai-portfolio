@@ -1,0 +1,24 @@
+name: Syahri Maulana Ramadhan
+nickname: Ari
+title: Software Engineer
+years_of_experience: 5
+primary_roles:
+  - Frontend Developer
+specializations:
+  - Frontend Developer
+summary: >
+  I am a passionate and dedicated software engineer with over 5 years of experience in frontend development. I specialize in creating responsive and user-friendly web applications using modern technologies. My expertise includes JavaScript, VueJS, and CSS, and I am committed to delivering high-quality code and innovative solutions to enhance user experiences.
+skills:
+  - JavaScript
+  - Typescript
+  - React
+  - Vue
+contact_links:
+  - type: Email
+    url: mailto:syahri.maulana.ramadhan@gmail.com
+  - type: LinkedIn
+    url: https://www.linkedin.com/in/syahrimaulana/
+  - type: GitHub
+    url: https://github.com/syhrimr
+  - type: Twitter
+    url: https://twitter.com/arinomluu
